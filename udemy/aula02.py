@@ -1,0 +1,5 @@
+nome = input("Digite seu nome: ")
+altura = float(input("Digite sua altura: "))
+peso = int(input("Digite seu peso: "))
+imc = peso / (altura * altura)
+print(f"Seu nome é {nome}, sua altura é {altura}, voce pesa {peso} e seu imc e de {imc:0.2f}")
